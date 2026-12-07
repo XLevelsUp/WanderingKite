@@ -195,6 +195,15 @@ export function Footer({ account = 'wanderingkite', showInstagram = true, tone =
                   Open in Google Maps
                 </a>
               </li>
+              {/* The two local pages (colorwhistle.com/coimbatore-agency style): the site's Coimbatore wording lives there. */}
+              <li>
+                <Link href="/photography-in-coimbatore" className="inline-block py-1 hover:text-foreground">
+                  Photographers in Coimbatore
+                </Link>
+                <Link href="/studio-space-in-coimbatore" className="block py-1 hover:text-foreground">
+                  Studio for rent in Coimbatore
+                </Link>
+              </li>
               <li className="flex items-start gap-2">
                 <Clock className="mt-0.5 h-4 w-4 flex-shrink-0" />
                 <span>

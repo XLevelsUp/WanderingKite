@@ -23,9 +23,8 @@ export async function generateMetadata({
   const { category } = await searchParams;
   const active = categoryFromSlug(category);
 
-  const title = active
-    ? `${CATEGORY_LABELS[active]} | Wandering Kite Blog`
-    : 'Photography Blog | Wandering Kite Coimbatore';
+  // " | Wandering Kite" comes from the root title template.
+  const title = active ? `${CATEGORY_LABELS[active]} – Photography Blog` : 'Photography Blog';
 
   const description = active
     ? `Articles on ${CATEGORY_LABELS[active].toLowerCase()} from the Wandering Kite Photography team in Coimbatore.`

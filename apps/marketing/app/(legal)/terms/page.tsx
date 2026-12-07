@@ -4,7 +4,7 @@ import { generateWhatsAppLink } from '@/lib/whatsapp';
 import { siteConfig } from '@/config/site';
 
 export const metadata: Metadata = {
-  title: 'Equipment Rental Policy | Wandering Kite Coimbatore',
+  title: 'Equipment Rental Policy',
   description:
     'Professional terms for cinematography gear, lighting, and studio equipment rentals at Wandering Kite.',
 };

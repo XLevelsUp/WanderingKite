@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { ArrowUpRight, MapPin } from 'lucide-react';
 import { generateWhatsAppLink } from '@/lib/whatsapp';
 import { termsData } from '@/lib/service-terms';
+import { cityHref } from '@/lib/photography/data';
 
 const d = (ms: number) => ({ '--d': `${ms}ms` }) as CSSProperties;
 
@@ -37,7 +38,7 @@ export function PhotoClosing({ cities, wrap }: { cities: { slug: string; name: s
             {cities.map((c, i) => (
               <li key={c.slug} data-reveal style={d(100 + i * 50)}>
                 <Link
-                  href={`/photography/wedding-photographer-in-${c.slug}`}
+                  href={cityHref(c)}
                   className="inline-flex h-11 items-center gap-2 rounded-full border border-foreground/25 bg-card px-4 text-sm font-medium text-foreground transition-[color,background-color,border-color,transform] duration-300 hover:-translate-y-0.5 hover:border-primary hover:bg-primary hover:text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 >
                   <MapPin className="h-3.5 w-3.5" aria-hidden />

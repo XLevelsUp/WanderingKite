@@ -18,7 +18,8 @@ async function getPhotographyEntries(baseUrl: string): Promise<MetadataRoute.Sit
       ...cat.sections.map((sec) => entry(`/photography/${sec.slug}`, 0.9)),
       ...cat.categories.map((c) => entry(categoryHref(c), 0.8)),
       ...albums.map((a) => entry(albumHref(a), 0.7)),
-      ...cat.cities.filter((c) => citiesWithWork.has(c.slug)).map((c) => entry(cityHref(c), 0.7)),
+      // Coimbatore is listed separately as /photography-in-coimbatore (its old city URL redirects there).
+      ...cat.cities.filter((c) => c.slug !== 'coimbatore' && citiesWithWork.has(c.slug)).map((c) => entry(cityHref(c), 0.7)),
     ];
   } catch {
     return [];
@@ -72,6 +73,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: 'monthly',
       priority: 1.0,
     },
+    // The two local pages: all "in Coimbatore" wording lives here (service pages stay general).
+    { url: `${baseUrl}/photography-in-coimbatore`, lastModified: currentDate, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${baseUrl}/studio-space-in-coimbatore`, lastModified: currentDate, changeFrequency: 'monthly', priority: 0.9 },
     ...photographyEntries,
     ...(siteConfig.features.rentals
       ? [{ url: `${baseUrl}/rentals`, lastModified: currentDate, changeFrequency: 'monthly' as const, priority: 1.0 }]

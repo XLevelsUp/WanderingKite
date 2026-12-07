@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { LegalPage, type LegalSection } from '@/components/legal/LegalPage';
 
 export const metadata: Metadata = {
-  title: 'Photography Service Agreement | Wandering Kite',
+  title: 'Photography Service Agreement',
   description:
     'Usage rights, licensing, and booking terms for professional photography sessions in Coimbatore.',
 };

@@ -20,37 +20,10 @@ import { RentalCartSummary } from '@/components/rentals/RentalCartSummary';
 import ServiceTerms from '@/components/sections/ServiceTerms';
 
 export const metadata: Metadata = {
-  title: 'Camera & Lens Rental Coimbatore | Sony, Canon, Rode | Daily Rates',
+  // General, no city; " | Wandering Kite" is added by the root template.
+  title: 'Camera & Lens Rental',
   description:
-    'Rent Sony, Canon cameras, lenses, lighting & Rode audio gear in Coimbatore. Insured equipment. Customizable hourly, daily & weekly pricing plans. Delivery available. Book on WhatsApp.',
-  keywords: [
-    // Answer the Public: "rent / hire / borrow" camera patterns
-    'camera rental Coimbatore',
-    'rent camera near me Coimbatore',
-    'DSLR rental Coimbatore',
-    'mirrorless camera rental Coimbatore',
-    'Sony A7 rental Coimbatore',
-    'Canon R6 rental Coimbatore',
-    // Lens-specific
-    'lens rental Coimbatore',
-    'prime lens rental Coimbatore',
-    'zoom lens rental Tamil Nadu',
-    // Lighting & audio
-    'lighting equipment rental Coimbatore',
-    'Rode microphone rental Coimbatore',
-    'audio equipment rental Tamil Nadu',
-    // Intent + comparison
-    'camera rental per day Coimbatore',
-    'camera rental with delivery Coimbatore',
-    // Neighboring cities
-    'camera rental Tirupur',
-    'equipment rental near Erode',
-    'photography gear rental Salem',
-    // Purpose-based
-    'camera rental for wedding Coimbatore',
-    'video camera rental Coimbatore',
-    'photography equipment rental Coimbatore',
-  ],
+    'Camera and lens rental: Sony and Canon bodies, lenses, lighting and Rode audio gear. Insured, with daily and weekly rates. Book on WhatsApp.',
   openGraph: {
     title: 'Camera & Equipment Rental Coimbatore | Sony, Canon, Rode',
     description:

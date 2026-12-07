@@ -6,34 +6,18 @@ import { Footer } from '@/components/shared/Footer';
 import { JsonLd, buildReviewSchema } from '@/lib/schema-helpers';
 import { homepageTestimonials } from '@/lib/service-page-data';
 
+// General (no city): the local wording lives on /photography-in-coimbatore and /studio-space-in-coimbatore.
+const HOME_TITLE = 'Wandering Kite Studio – Photography & Creative Studio';
+const HOME_DESCRIPTION =
+  'Wandering Kite Studio: wedding and commercial photography, a 1200 sq ft photography studio for rent and podcast recording, all under one roof. 5★ on Google.';
+
 export const metadata: Metadata = {
-  title: 'Wandering Kite | Best Photographers in Coimbatore | Wedding & Commercial',
-  description:
-    "Book Coimbatore's top wedding, event & commercial photographers. BIS-quality work, RS Puram studio, 1200 sq ft rental space. View portfolio & book today.",
-  keywords: [
-    'photography studio Coimbatore',
-    'creative studio Coimbatore',
-    'camera rental Coimbatore',
-    'studio rental near me Coimbatore',
-    'podcast studio Coimbatore',
-    'best photographer in Coimbatore',
-    'where to rent camera in Coimbatore',
-    'photography services near RS Puram',
-    'creative agency Coimbatore',
-    'studio space Tirupur',
-    'photographer near Erode',
-    'photography studio Salem Tamil Nadu',
-    'Wandering Kite Studio Coimbatore',
-    'Wandering Kite photography',
-    'top rated photography studio Coimbatore',
-    'photography and studio rental Coimbatore',
-    'video studio with equipment rental',
-    'one stop creative studio Coimbatore',
-  ],
+  // Home owns the brand; each service has its own page and keyword.
+  title: { absolute: HOME_TITLE },
+  description: HOME_DESCRIPTION,
   openGraph: {
-    title: 'Wandering Kite Studio — Photography & Creative Spaces Coimbatore',
-    description:
-      'Photography, camera rentals, 1200 sq ft studio & podcast recording in RS Puram, Coimbatore. 5★ Google rated. Book via WhatsApp.',
+    title: HOME_TITLE,
+    description: HOME_DESCRIPTION,
     url: 'https://www.wanderingkite.in',
     images: [
       {

@@ -32,7 +32,8 @@ export async function generateMetadata({
     : 'Notes on studio production, video, podcasting and content creation from Studio Space Coimbatore.';
 
   return {
-    title,
+    // Studio brand: absolute, so the site's " | Wandering Kite" suffix isn't added on top.
+    title: { absolute: title },
     description,
     alternates: {
       canonical: active ? `${BASE_PATH}?category=${category}` : BASE_PATH,

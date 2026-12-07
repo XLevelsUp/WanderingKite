@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { LegalCallout, LegalPage, type LegalSection } from '@/components/legal/LegalPage';
 
 export const metadata: Metadata = {
-  title: 'Studio Space Regulations | Wandering Kite Coimbatore',
+  title: 'Studio Space Regulations',
   description:
     'Access rules and conduct guidelines for the Wandering Kite creative studio space.',
 };

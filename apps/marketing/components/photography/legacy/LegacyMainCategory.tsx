@@ -148,13 +148,13 @@ export function legacyMainCategoryMetadata(categoryId: string): Metadata {
 
   if (!category) {
     return {
-      title: 'Category Not Found | Wandering Kite Studio',
+      title: 'Category Not Found',
       description: 'The photography category you are looking for does not exist.',
     };
   }
 
   return {
-    title: `${category.title} in Coimbatore | Wandering Kite Studio`,
+    title: `${category.title} in Coimbatore`,
     description:
       categoryMetaDescriptions[categoryId] ?? category.description,
     openGraph: {

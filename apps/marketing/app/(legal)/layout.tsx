@@ -5,7 +5,7 @@ import { siteConfig } from '@/config/site';
 
 export const metadata: Metadata = {
   title: {
-    template: '%s | Wandering Kite Coimbatore',
+    template: '%s | Wandering Kite',
     default: 'Legal & Trust | Wandering Kite',
   },
   description:

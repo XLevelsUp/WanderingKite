@@ -63,7 +63,8 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   const path = categoryHref(c);
   const pageNum = Number(page) > 1 ? Number(page) : 1;
   return {
-    title: `${heading} in ${cityName}`,
+    // General, no city (local wording lives on /photography-in-coimbatore); " | Wandering Kite" comes from the template.
+    title: heading,
     description: (c.intro ?? defaultIntro(c, cat)).slice(0, 158),
     // City filters point at the main category page (cities have their own landing pages); later pages self-canonicalise.
     alternates: { canonical: `${SITE}${path}${pageNum > 1 ? `?page=${pageNum}` : ''}` },

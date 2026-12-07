@@ -33,7 +33,7 @@ export async function generateMetadata({
   const post = await getBlogPostBySlug(slug, 'PHOTOGRAPHY');
 
   if (!post) {
-    return { title: 'Post not found | Wandering Kite' };
+    return { title: 'Post not found' };
   }
 
   const title = post.meta_title || post.title;

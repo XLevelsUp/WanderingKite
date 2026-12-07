@@ -43,6 +43,13 @@ const nextConfig: NextConfig = {
                 destination: '/studiospace',
                 permanent: true,
             },
+            // The old Coimbatore wedding-city page merged into the one local photography page (all photography, not
+            // just weddings), so the two stop competing for "photographer in Coimbatore". Other city pages stay.
+            {
+                source: '/photography/wedding-photographer-in-coimbatore',
+                destination: '/photography-in-coimbatore',
+                permanent: true,
+            },
         ];
     },
 };

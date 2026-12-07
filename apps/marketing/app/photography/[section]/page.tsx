@@ -10,14 +10,16 @@ type Props = { params: Promise<{ section: string }>; searchParams: Promise<{ pag
 
 const SITE = 'https://www.wanderingkite.in';
 
+// Titles get " | Wandering Kite" from the root template (≤ 60 in total). General, no city: the local wording lives
+// on /photography-in-coimbatore and the per-city wedding pages.
 const META: Record<string, { title: string; description: string }> = {
   weddings: {
-    title: 'Wedding & Event Photographer in Coimbatore',
-    description: 'Candid wedding, baby, maternity and family event photography in Coimbatore, Chennai, Bangalore, Salem, Erode, Tiruppur and Pollachi. Browse real albums and check your date.',
+    title: 'Wedding & Event Photography',
+    description: 'Candid wedding, baby, maternity and family event photography. Browse real albums by tradition and occasion, and check your date on WhatsApp.',
   },
   corporate: {
-    title: 'Corporate Photography & Video Production in Coimbatore',
-    description: 'Corporate events, conferences, headshots, product photography, ads, music videos and short films for brands across Coimbatore, Chennai and Bangalore.',
+    title: 'Corporate Photography & Video Production',
+    description: 'Corporate photography and video production: events, conferences, headshots, product shoots, ads and brand films, delivered ready to publish.',
   },
 };
 
@@ -41,7 +43,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     // A city page with no published albums is thin content: keep it reachable but out of the index until there's local work to show.
     const { total } = await getAlbums({ city: city.slug, pageSize: 1 });
     return {
-      title: `${cityPageTitle(city)} | Candid Wedding & Event Photography`,
+      title: cityPageTitle(city),
       description,
       ...(total === 0 ? { robots: { index: false, follow: true } } : {}),
       alternates: { canonical: url },

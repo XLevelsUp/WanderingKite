@@ -33,7 +33,7 @@ export async function generateMetadata({
   const post = await getBlogPostBySlug(slug, 'STUDIO');
 
   if (!post) {
-    return { title: 'Post not found | Wandering Kite' };
+    return { title: 'Post not found' };
   }
 
   // Author-supplied meta wins; otherwise fall back to the title and an

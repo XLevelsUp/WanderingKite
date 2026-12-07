@@ -61,7 +61,9 @@ export function sectionTree(cat: Catalog, section: string) {
 export const albumHref = (a: Pick<Album, 'slug' | 'category'>) =>
   a.category && a.slug ? `/photography/${a.category.section_slug}/${a.category.slug}/${a.slug}` : '/photography';
 export const categoryHref = (c: Pick<Category, 'section_slug' | 'slug'>) => `/photography/${c.section_slug}/${c.slug}`;
-export const cityHref = (city: Pick<City, 'slug'>) => `/photography/wedding-photographer-in-${city.slug}`;
+// Coimbatore's page is the site-wide local page (/photography-in-coimbatore; the old URL 301s there), so link to it directly.
+export const cityHref = (city: Pick<City, 'slug'>) =>
+  city.slug === 'coimbatore' ? '/photography-in-coimbatore' : `/photography/wedding-photographer-in-${city.slug}`;
 
 const ALBUM_COLS = 'id, title, slug, client_names, story, shoot_date, cover_image_url, featured, city_slug, category_id';
 
