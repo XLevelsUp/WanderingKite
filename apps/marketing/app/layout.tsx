@@ -30,40 +30,16 @@ export const metadata: Metadata = {
   // Fixes broken OG/Twitter image URLs — Next.js requires this for relative paths
   metadataBase: new URL('https://www.wanderingkite.in'),
 
+  // SEO rules (whole site): service pages stay general (no city) — the "in Coimbatore" wording lives only on
+  // /photography-in-coimbatore and /studio-space-in-coimbatore (colorwhistle.com/coimbatore-agency approach).
+  // One primary keyword per page at the start of its title; whole title ≤ 60 characters
+  // including the " | Wandering Kite" suffix this template adds (so page titles stay ≤ 43); descriptions ≤ 160.
+  // No meta keywords tag anywhere: Google ignores it, and it only handed competitors our target list.
   title: {
-    default: 'Wandering Kite Studio | Photography & Studio Coimbatore',
-    template: `%s | Wandering Kite Studio`,
+    default: 'Wandering Kite Studio – Photography & Creative Studio',
+    template: `%s | Wandering Kite`,
   },
   description: brandConfig.description,
-  keywords: [
-    // Hyper-local primary
-    'photography studio Coimbatore',
-    'camera rental Coimbatore',
-    'studio rental RS Puram Coimbatore',
-    'podcast studio Coimbatore',
-    'event photography Coimbatore',
-    // Neighborhood & nearby cities
-    'RS Puram studio',
-    'photography studio near RS Puram',
-    'camera rental Tirupur',
-    'photography services Salem',
-    'studio rental Erode',
-    // Service + location
-    'wedding photography Coimbatore',
-    'commercial photography Tamil Nadu',
-    'podcast recording studio Tamil Nadu',
-    'video studio rental Coimbatore',
-    'equipment rental near me Coimbatore',
-    // Brand & equipment
-    'Sony camera rental Coimbatore',
-    'Canon lens rental Coimbatore',
-    'Rode microphone rental',
-    'cyclorama wall studio Coimbatore',
-    // Intent-based
-    'hire photographer Coimbatore',
-    'book photography studio Coimbatore',
-    'rent camera gear Coimbatore',
-  ],
   authors: [{ name: 'Wandering Kite Studio' }],
   // Geo meta tags — strengthens local pack eligibility for RS Puram / Coimbatore
   // p:domain_verify — Pinterest domain ownership verification
@@ -81,7 +57,7 @@ export const metadata: Metadata = {
     locale: 'en_IN',
     url: brandConfig.url,
     siteName: 'Wandering Kite Studio',
-    title: 'Wandering Kite Studio — Photography & Creative Spaces Coimbatore',
+    title: 'Wandering Kite Studio – Photography & Creative Studio',
     description: brandConfig.description,
     images: [
       {
@@ -94,7 +70,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Wandering Kite Studio | Photography & Studio Coimbatore',
+    title: 'Wandering Kite Studio – Photography & Creative Studio',
     description: brandConfig.description,
     images: ['/og-image.jpg'],
   },

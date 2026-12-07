@@ -117,21 +117,14 @@ export function legacySubCategoryMetadata(mainCategory: string, subCategory: str
 
   if (!category || !sub) {
     return {
-      title: 'Category Not Found | Wandering Kite Studio',
+      title: 'Category Not Found',
       description: 'The photography category you are looking for does not exist.',
     };
   }
 
   return {
-    title: `Professional ${sub.title} Photographer in Coimbatore | Elegant ${sub.title} - Wandering Kite`,
-    description: `Professional ${sub.title} photography in Coimbatore. ${sub.description}. View our portfolio and photography packages price.`,
-    keywords: [
-      `Best ${sub.title} Photographer in Coimbatore`,
-      `${sub.title} photography packages price`,
-      `${sub.title} Coimbatore`,
-      `Professional ${sub.title} India`,
-      mainCategory,
-    ],
+    title: `${sub.title} Photographer in Coimbatore`,
+    description: `Professional ${sub.title} photography in Coimbatore. ${sub.description}. View our portfolio.`,
     openGraph: {
       title: `Professional ${sub.title} Photographer in Coimbatore`,
       description: `Professional ${sub.title} photography in Coimbatore. ${sub.description}.`,

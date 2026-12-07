@@ -53,16 +53,17 @@ export function HeroSection({ media }: { media?: HeroMedia }) {
       <div className="mx-auto grid w-full max-w-7xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16 lg:px-12 2xl:max-w-[88rem] 2xl:gap-20 3xl:max-w-[112rem] 3xl:px-16">
         {/* Copy — first on mobile: it is the LCP element and the core message. */}
         <div className="text-center lg:order-2 lg:col-span-6 lg:text-left xl:col-span-5">
-          {/* Eyebrow + h1 are not animated: they paint before hydration, which keeps LCP fast. */}
-          <p className="mb-5 text-[11px] font-semibold uppercase tracking-[0.28em] text-accent-text sm:text-xs 2xl:text-sm">
-            Creative Infrastructure
-          </p>
+          {/* Eyebrow + headline are not animated: they paint before hydration, which keeps LCP fast.
+              SEO: the small eyebrow is the page's H1 (it carries the keyword); the big tagline is styled text, so the design is unchanged. */}
+          <h1 className="mb-5 text-[11px] font-semibold uppercase tracking-[0.28em] text-accent-text sm:text-xs 2xl:text-sm">
+            Photography &amp; Creative Studio
+          </h1>
 
-          <h1 className="text-[clamp(2.75rem,9vw,5.25rem)] font-bold leading-[1.02] tracking-[-0.035em] text-foreground lg:text-[clamp(3rem,4.6vw,4.75rem)] 2xl:text-[clamp(4.75rem,4.3vw,6.5rem)]">
+          <p className="text-[clamp(2.75rem,9vw,5.25rem)] font-bold leading-[1.02] tracking-[-0.035em] text-foreground lg:text-[clamp(3rem,4.6vw,4.75rem)] 2xl:text-[clamp(4.75rem,4.3vw,6.5rem)]">
             Where Vision
             <br />
             <span className="text-accent-bright">Meets Craft</span>
-          </h1>
+          </p>
 
           <motion.div
             initial={reduce ? { opacity: 0 } : { opacity: 0, y: 14 }}

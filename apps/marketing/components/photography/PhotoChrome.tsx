@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { ChevronRight, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { generateWhatsAppLink } from '@/lib/whatsapp';
 import { siteConfig } from '@/config/site';
-import type { Category } from '@/lib/photography/data';
+import { cityHref, type Category } from '@/lib/photography/data';
 
 /** Same container width steps as the landing and studio pages. */
 export const PHOTO_WRAP = 'mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12 2xl:max-w-[88rem] 3xl:max-w-[112rem] 3xl:px-16';
@@ -104,7 +104,7 @@ export function CitiesBand({ cities, title = 'Based in Coimbatore, booked across
           {cities.map((c) => (
             <li key={c.slug}>
               <Link
-                href={`/photography/wedding-photographer-in-${c.slug}`}
+                href={cityHref(c)}
                 className="inline-flex h-10 items-center gap-1.5 rounded-full border border-border px-4 text-sm font-medium text-foreground transition-colors hover:border-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               >
                 <MapPin className="h-3.5 w-3.5" aria-hidden />

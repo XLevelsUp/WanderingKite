@@ -3,7 +3,7 @@ import { LegalPage, type LegalSection } from '@/components/legal/LegalPage';
 import { siteConfig } from '@/config/site';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | Wandering Kite Studio',
+  title: 'Privacy Policy',
   description:
     'Privacy policy for Wandering Kite Studio - How we collect, use, and protect your personal information.',
 };

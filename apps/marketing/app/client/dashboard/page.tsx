@@ -7,7 +7,7 @@ import ClientDashboardWrapper from "@/components/client-dashboard/ClientDashboar
 import { logger } from '@/lib/logger';
 
 export const metadata = {
-  title: "Client Dashboard — WanderingKite Studio",
+  title: "Client Dashboard",
   description: "View your bookings, active rentals, and preferred creative services.",
 };
 

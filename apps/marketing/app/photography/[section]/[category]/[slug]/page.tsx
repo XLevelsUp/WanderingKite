@@ -25,8 +25,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = albumTitle(album);
   const where = album.city ? ` in ${album.city.name}` : '';
   const desc = album.story?.slice(0, 158) ?? `${title} — ${categoryHeading(album.category).toLowerCase()}${where} by Wandering Kite.`;
+  // No city in titles (local wording lives on /photography-in-coimbatore). Keep the whole title ≤ 60 with the
+  // " | Wandering Kite" suffix (≤ 43 here): drop the category if it's too long.
+  const withCategory = `${title} – ${categoryHeading(album.category)}`;
+  const fit = withCategory.length <= 43 ? withCategory : title;
   return {
-    title: `${title} — ${categoryHeading(album.category)}${where}`,
+    title: fit,
     description: desc,
     alternates: { canonical: `${SITE}${albumHref(album)}` },
     openGraph: {

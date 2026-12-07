@@ -30,6 +30,8 @@ const LLMS_TXT = `# Wandering Kite Studio — LLM Navigation Guide
 
 - [Home](https://www.wanderingkite.in/): Business overview, all services, testimonials, FAQ
 - [About / Founder](https://www.wanderingkite.in/about/founder): Founder biography and studio story
+- [Photographers in Coimbatore](https://www.wanderingkite.in/photography-in-coimbatore): Local photography page — address, hours, recent shoots and FAQ for Coimbatore
+- [Studio for Rent in Coimbatore](https://www.wanderingkite.in/studio-space-in-coimbatore): Local studio page — 1200 sq ft RS Puram studio, podcast recording, address, hours and FAQ
 - [Privacy Policy](https://www.wanderingkite.in/privacy): Data handling and privacy terms
 - [Terms of Service](https://www.wanderingkite.in/terms): Booking terms and conditions
 

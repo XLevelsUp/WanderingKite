@@ -27,17 +27,16 @@ import { photographyTestimonials } from '@/lib/service-page-data';
 import { getAlbums, getCatalog, getPortfolioPhotos } from '@/lib/photography/data';
 
 const PAGE_URL = `${siteConfig.url}/photography`;
-const TITLE = 'Wedding & Event Photographer in Coimbatore | Wandering Kite';
+// General (no city): "photographers in Coimbatore" is owned by /photography-in-coimbatore.
+const TITLE = 'Professional Photography Services | Wandering Kite';
 const DESCRIPTION =
-  'Candid wedding, event, portrait and product photography from RS Puram, Coimbatore. See real albums, how we work and check your date on WhatsApp.';
+  'Professional photography services for candid weddings, family events, portraits and product shoots. See real albums, how we work, and check your date.';
 const OG_IMAGE = { url: '/og-photography.jpg', width: 1200, height: 630, alt: 'Bride and groom at a temple wedding in Coimbatore, photographed by Wandering Kite' };
 
-// Title is absolute (≈60 chars) so the layout's " | Wandering Kite Studio" template doesn't push it past what Google shows.
-// No `keywords`: search engines ignore the tag and the audit flagged it as stuffing.
+// Title is absolute (≤ 60 chars) so the layout's " | Wandering Kite" template isn't added twice.
 export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
-  keywords: null, // drop the site-wide (rental-heavy) keywords tag inherited from the root layout
 
   openGraph: {
     type: 'website',
@@ -248,7 +247,7 @@ export default async function PhotographyPage() {
               </div>
 
               <h1 className="mt-5 font-bold leading-[1.08] tracking-[-0.03em]">
-                <span className="block text-3xl text-foreground sm:text-4xl lg:text-[2.75rem]">Best Photographers in Coimbatore</span>
+                <span className="block text-3xl text-foreground sm:text-4xl lg:text-[2.75rem]">Professional Photography Services</span>
                 <span className="mt-2 block text-lg font-semibold tracking-[-0.01em] text-accent-text sm:text-xl">Wedding, Events &amp; Commercial</span>
               </h1>
 

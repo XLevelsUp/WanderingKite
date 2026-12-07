@@ -67,42 +67,18 @@ const podcastEquipment = [
   },
 ];
 
+// General (no city): "studio for rent in Coimbatore" is owned by /studio-space-in-coimbatore.
+const STUDIO_TITLE = 'Photography & Video Studio for Rent | Studio Space';
+const STUDIO_DESCRIPTION =
+  'Rent a 1200 sq ft photography and video studio with an infinity wall, Godox lighting, 9 backdrops and a podcast setup. Book by the hour on WhatsApp.';
+
 export const metadata: Metadata = {
-  title: 'Photography Studio Rental in Coimbatore | 1200 Sq Ft | RS Puram | Book by Hour',
-  description:
-    'A Professional Photography Studio Built for Creators in Coimbatore. Rent our premium 1200 sq ft studio space with Godox lighting, infinity wall, and backdrops. Book by the hour.',
-  keywords: [
-    // Core local terms
-    'photography studio rental Coimbatore',
-    'studio space for rent Coimbatore',
-    'photo studio RS Puram Coimbatore',
-    'video studio rental Coimbatore',
-    // Size/spec-based queries
-    '1200 sq ft studio Coimbatore',
-    'studio with infinity wall Coimbatore',
-    'studio with white backdrop Coimbatore',
-    // Pricing intent (high-conversion)
-    'studio rental per hour Coimbatore',
-    'hourly studio rental Coimbatore',
-    'half day studio rental Coimbatore',
-    'affordable studio rental Coimbatore',
-    // Use case
-    'fashion photography studio Coimbatore',
-    'product shoot studio Coimbatore',
-    'corporate video studio Coimbatore',
-    'YouTube video studio Coimbatore',
-    // Neighboring cities
-    'studio rental near Tirupur',
-    'photo studio Salem Tamil Nadu',
-    'studio for rent Tamil Nadu',
-    // Equipment included
-    'studio with Godox lighting Coimbatore',
-    'studio rental with equipment included',
-  ],
+  // Absolute: the studio has its own brand (Studio Space), so the site's " | Wandering Kite" suffix isn't added.
+  title: { absolute: STUDIO_TITLE },
+  description: STUDIO_DESCRIPTION,
   openGraph: {
-    title: 'Photography Studio Rental in Coimbatore | 1200 Sq Ft | RS Puram | Book by Hour',
-    description:
-      'A Professional Photography Studio Built for Creators in Coimbatore. Rent our premium 1200 sq ft studio space with Godox lighting, infinity wall & backdrops.',
+    title: STUDIO_TITLE,
+    description: STUDIO_DESCRIPTION,
     url: 'https://www.wanderingkite.in/studiospace',
     images: [{ url: '/og-studio.jpg', width: 1200, height: 630 }],
   },
@@ -423,33 +399,31 @@ export default async function StudioPage() {
                 <Building2 className="h-3.5 w-3.5" />
                 Studio Rental
               </div>
+              {/* H1 = the page's one keyword, no city (that lives on /studio-space-in-coimbatore); the chips sit outside it. */}
               <h1 className="mt-6 font-bold leading-tight tracking-[-0.02em]">
                 <span className="block text-3xl text-foreground sm:text-4xl lg:text-[2.75rem]">
                   Photography Studio Space
                 </span>{' '}
                 <span className="mt-2 block text-2xl text-accent-text sm:text-3xl">
-                  Rental Place in Coimbatore
-                </span>{' '}
-                {/* Same words as before, shown as three chips; the " | " separators stay in the text for SEO/screen readers. */}
-                <span className="mt-6 flex flex-wrap gap-2 text-sm font-semibold text-foreground">
-                  {['1200 Sq Ft', 'RS Puram', 'Book by Hour'].map((t, i) => (
-                    <span key={t} className="inline-flex items-center">
-                      {i > 0 && <span className="sr-only"> | </span>}
-                      <span className="rounded-full border border-border bg-card px-3 py-1.5">{t}</span>
-                    </span>
-                  ))}
+                  for Rent by the Hour
                 </span>
               </h1>
+              <ul className="mt-6 flex flex-wrap gap-2 text-sm font-semibold text-foreground" aria-label="Studio highlights">
+                {['1200 Sq Ft', 'RS Puram', 'Book by Hour'].map((t) => (
+                  <li key={t} className="rounded-full border border-border bg-card px-3 py-1.5">{t}</li>
+                ))}
+              </ul>
             </div>
             <div className="lg:col-span-5 lg:border-l lg:border-border lg:pl-10">
-              <h2 className="font-normal leading-relaxed">
-                <span className="block text-base font-medium text-accent-text">
+              {/* Intro copy, not a heading (headings stay short labels). */}
+              <div className="font-normal leading-relaxed">
+                <p className="text-base font-medium text-accent-text">
                   A Professional Photography Studio Built for Creators in Coimbatore
-                </span>{' '}
-                <span className="mt-2 block text-base text-muted-foreground">
+                </p>
+                <p className="mt-2 text-base text-muted-foreground">
                   Looking for the best photography studio for rent in Coimbatore? Studiospace offers a premium 1200 sq ft studio near RS Puram with Godox lighting, infinity wall &amp; 9 backdrops. Book by the hour, half day or full day.
-                </span>
-              </h2>
+                </p>
+              </div>
               <a
                 href={generateWhatsAppLink('studio')}
                 target="_blank"

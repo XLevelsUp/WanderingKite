@@ -15,39 +15,12 @@ import { JsonLd } from '@/lib/schema-helpers';
 import { Mic, Headphones, Radio, Zap, ArrowRight, Check } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Podcast Recording Studio Coimbatore | Rode, Shure | Book Now',
+  // Owns "podcast studio in Coimbatore". Studio brand, so absolute (no " | Wandering Kite" suffix).
+  title: { absolute: 'Podcast Recording Studio in Coimbatore | Studio Space' },
   description:
-    'Acoustic-treated podcast studio in Coimbatore with Rode Procaster, Shure SM7B & 4K video. From ₹1,200/hr. Solo to full production packages. Book on WhatsApp.',
-  keywords: [
-    // Core podcast intent
-    'podcast studio Coimbatore',
-    'podcast recording studio Coimbatore',
-    'record podcast Coimbatore',
-    'podcast studio near me Coimbatore',
-    // Equipment-specific (high-intent)
-    'Rode microphone studio Coimbatore',
-    'Shure SM7B recording Coimbatore',
-    'multi-track recording studio Coimbatore',
-    'acoustic recording studio Coimbatore',
-    // "how to" / question intent (Answer the Public)
-    'how to record a podcast in Coimbatore',
-    'podcast recording cost Coimbatore',
-    'professional podcast studio Tamil Nadu',
-    // Video podcast trend
-    'video podcast studio Coimbatore',
-    '4K podcast recording Coimbatore',
-    'YouTube podcast studio Coimbatore',
-    // Persona-based
-    'podcast studio for startups Coimbatore',
-    'interview recording studio Coimbatore',
-    // Neighboring cities
-    'podcast studio Tirupur',
-    'audio recording studio Tamil Nadu',
-    'podcast production India',
-    'podcast recording India',
-  ],
+    'Acoustic-treated podcast studio in Coimbatore with Rode Procaster, Shure SM7B and 4K video. Solo to full production packages. Book on WhatsApp.',
   openGraph: {
-    title: 'Podcast Recording Studio Coimbatore | Rode, Shure, 4K Video',
+    title: 'Podcast Recording Studio in Coimbatore | Studio Space',
     description:
       'Professional podcast studio in Coimbatore with acoustic treatment, Rode Procaster, Shure SM7B & 4K video option. From ₹1,200/hr.',
     url: 'https://www.wanderingkite.in/podcast',
@@ -256,7 +229,7 @@ export default function PodcastPage() {
               </p>
               <h1 className="mt-6 text-3xl font-bold leading-tight tracking-[-0.02em] text-foreground sm:text-4xl lg:text-[2.75rem]">
                 Podcast Recording{' '}
-                <span className="text-accent-text">Studio</span>
+                <span className="text-accent-text">Studio in Coimbatore</span>
               </h1>
               <p className="mt-4 max-w-xl text-base leading-relaxed text-muted-foreground">
                 Broadcast-quality podcast recording with professional acoustics,
